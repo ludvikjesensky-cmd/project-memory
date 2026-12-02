@@ -258,3 +258,20 @@ projects:
       - Three planned audio formats: AI voice essay, author's own voice, NotebookLM two-voice conversation.
       - Production tools and monetization viability have not been experimentally validated; read CURRENT_STATE and OPEN_QUESTIONS before architecture work.
       - Related inspiration Paper World remains a distinct creative project; do not treat Blender or any renderer as an implemented dependency.
+
+  - id: book-50-vek-kdy-se-vsechno-meni
+    name: 50 – věk, kdy se všechno mění
+    status: active
+    source_of_truth:
+      type: github
+      repository: ludvikjesensky-cmd/book-50-vek-kdy-se-vsechno-meni
+      entrypoint: PROJECT.md
+    operational:
+      type: not-configured
+      note: Literary development only; no operational database or production workflow.
+    notes:
+      - Private standalone literary project repository initialized and consolidated 2026-12-02 under CREATE_PROJECT.
+      - First-person woman's account of unexpected changes around fifty, centered on the fear of losing the familiar self; emotional consolation through possible shared experience, not medical explanation or therapy.
+      - Four-part, twelve-chapter working outline; extensive editorial concept, voice guide, source passages and provenance in docs/.
+      - No Lucka-authorized autobiographical prose exists yet; proposed first-person examples are explicitly identified as unverified literary drafts.
+      - Related to the wider Život trochu jinak themes and potentially to Tannenberg publishing, without confirmed publishing commitment.
