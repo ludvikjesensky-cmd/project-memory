@@ -275,3 +275,20 @@ projects:
       - Four-part, twelve-chapter working outline; extensive editorial concept, voice guide, source passages and provenance in docs/.
       - No Lucka-authorized autobiographical prose exists yet; proposed first-person examples are explicitly identified as unverified literary drafts.
       - Related to the wider Život trochu jinak themes and potentially to Tannenberg publishing, without confirmed publishing commitment.
+
+  - id: zivot-trochu-jinak
+    name: Život trochu jinak
+    status: active
+    source_of_truth:
+      type: github
+      repository: ludvikjesensky-cmd/zivot-trochu-jinak
+      entrypoint: PROJECT.md
+    operational:
+      type: not-configured
+      note: No verified media production stack, publishing runtime, audience analytics database or central Supabase/Kancelář connection yet.
+    notes:
+      - Private standalone family documentary and literary project created and initialized 2026-12-05 under CREATE_PROJECT.
+      - Focus: long-term personal storytelling about life after fifty, a long relationship, family, books, travel, the planned return to Bali and genuine, respectful audience trust.
+      - First season and pilot are editorial proposals only; no filming, publishing, website, membership or revenue has been verified.
+      - Book 50 – věk, kdy se všechno mění and Tannenberg retain their own separate Sources of Truth.
+      - Audience privacy and sustainable production take priority over engagement growth and monetized intimacy.
