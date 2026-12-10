@@ -323,6 +323,6 @@ projects:
       note: Editorial knowledge collection in private GitHub Markdown; no app, database, automatic intake or central work-node integration.
     notes:
       - Restarted 2026-12-10 from original primary texts after evidence of distorted paraphrases. Prior state safely archived in branch archive/pre-restart-2026-12-10.
-      - New main branch includes only clean project scaffolding, a 17-entry source catalog and a freshly read SRC-0001 from the 15-page original PDF. No old idea inventory or museum exhibits were migrated.
+      - New main branch contains clean project scaffolding, a 17-entry source catalog and three newly read original PDF texts (SRC-0001, SRC-0002, SRC-0003). No old idea inventory or museum exhibits were migrated.
       - Of 17 prior records, 16 are long-form texts (11 original PDFs available, five author-hosted articles) and one is an X-post collection. X is to be re-audited after completing source reading.
       - Editorial method: source fidelity, coherent argument, genuine intellectual merit, critical distinctions between source, interpretation and endorsement. Do not equate historical 394 intake notes with curated insight.
