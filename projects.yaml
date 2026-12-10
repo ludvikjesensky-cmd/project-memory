@@ -322,7 +322,7 @@ projects:
       type: not-configured
       note: Editorial knowledge collection in private GitHub Markdown; no app, database, automatic intake or central work-node integration.
     notes:
-      - Private long-term museum of intellectually valuable ideas regardless of authorship, with explicit provenance and separate capture, evaluation and adoption stages.
+      - Private long-term museum of valuable ideas regardless of authorship, now also preserving argument paths, cross-source relations and unresolved questions (D008-D010); explicit separation of documented source claims, interpretive reconstruction and our continuation.
       - Project Memory initialized 2026-12-10 per CREATE_PROJECT; same-day scope revision documented in D006-D007.
       - Fourteen Dan Koe source registers now preserve 286 idea occurrences (not deduplicated or independently validated); corpus coverage and limits documented in docs/DAN_KOE_PROFILE_REVIEW_2026.md. Three pilot thought records exist, including Idea Museum.
       - Captured ideas are not automatically endorsed, verified or adopted; no verified independent backup, public publication or monetization commitment.
