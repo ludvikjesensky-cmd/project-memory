@@ -292,3 +292,20 @@ projects:
       - First season and pilot are editorial proposals only; no filming, publishing, website, membership or revenue has been verified.
       - Book 50 – věk, kdy se všechno mění and Tannenberg retain their own separate Sources of Truth.
       - Audience privacy and sustainable production take priority over engagement growth and monetized intimacy.
+
+  - id: magazines-archive
+    name: Magzines
+    status: active
+    source_of_truth:
+      type: github
+      repository: ludvikjesensky-cmd/magazines-archive
+      entrypoint: PROJECT.md
+    operational:
+      type: not-configured
+      note: Target is isolated mag_* metadata and reading progress in the existing business-brief-v4 Supabase; private PDFs on Google Drive. Neither integration is deployed. No verified central Kancelář/work-node integration.
+    notes:
+      - Private mobile-first digital magazine library; brand Magzines, tagline Světová žurnalistika na vašem stole.
+      - Current state is pre-implementation; prototypes 0.1-0.5 exist outside the repository. No production application, Google Drive OAuth, database tables or domain deployment verified.
+      - Proposed URL magazines.businessbrief.cz and shared Business Brief hosting, but repository, deployment and data remain logically separate.
+      - Project Memory initialized and first consolidation completed 2026-12-10 according to CREATE_PROJECT.
+      - Before changing UI, read FAILURES and OPEN_QUESTIONS; dark v0.2 is a preferred visual reference, while the light Business Brief experiment is not the final approved design.
