@@ -322,7 +322,7 @@ projects:
       type: not-configured
       note: Editorial knowledge collection in private GitHub Markdown; no app, database, automatic intake or central work-node integration.
     notes:
-      - Private long-term museum with value-first curation (D011-D013): preserve meaningful ideas regardless of authorship or agreement, whole argument paths, contradictions and open questions; distinguish source, interpretation and endorsement.
-      - Project Memory initialized 2026-12-10 per CREATE_PROJECT; editorial method revised 2026-12-10 to v0.3 (D011-D013), replacing exhaustive extraction as the default.
-      - Seventeen source records; the historical 394 granularized occurrences were raw research notes, not 394 unique or curated insights. SRC-0017 is re-curated to six significant ideas and one tension, with its old 51 notes archived. Five thought records include accepted principles TH-0004 and TH-0005.
-      - Captured ideas are not automatically endorsed, verified or adopted; no verified independent backup, public publication or monetization commitment.
+      - Restarted 2026-12-10 from original primary texts after evidence of distorted paraphrases. Prior state safely archived in branch archive/pre-restart-2026-12-10.
+      - New main branch includes only clean project scaffolding, a 17-entry source catalog and a freshly read SRC-0001 from the 15-page original PDF. No old idea inventory or museum exhibits were migrated.
+      - Of 17 prior records, 16 are long-form texts (11 original PDFs available, five author-hosted articles) and one is an X-post collection. X is to be re-audited after completing source reading.
+      - Editorial method: source fidelity, coherent argument, genuine intellectual merit, critical distinctions between source, interpretation and endorsement. Do not equate historical 394 intake notes with curated insight.
