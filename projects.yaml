@@ -322,7 +322,7 @@ projects:
       type: not-configured
       note: Editorial knowledge collection in private GitHub Markdown; no app, database, automatic intake or central work-node integration.
     notes:
-      - Private long-term museum of valuable ideas regardless of authorship, now also preserving argument paths, cross-source relations and unresolved questions (D008-D010); explicit separation of documented source claims, interpretive reconstruction and our continuation.
-      - Project Memory initialized 2026-12-10 per CREATE_PROJECT; same-day scope revision documented in D006-D007.
-      - Seventeen source registers preserve 394 indexed idea occurrences: 286 from Dan Koe, 27 from Zack, and 81 from two Hussain Ibarra essays including SRC-0017 on AI, agency and future work. Newest source retains whole argument structure and three sourced AI claim corrections; remaining predictions and earnings are not independently validated. Four thought records include adopted principle TH-0004.
+      - Private long-term museum with value-first curation (D011-D013): preserve meaningful ideas regardless of authorship or agreement, whole argument paths, contradictions and open questions; distinguish source, interpretation and endorsement.
+      - Project Memory initialized 2026-12-10 per CREATE_PROJECT; editorial method revised 2026-12-10 to v0.3 (D011-D013), replacing exhaustive extraction as the default.
+      - Seventeen source records; the historical 394 granularized occurrences were raw research notes, not 394 unique or curated insights. SRC-0017 is re-curated to six significant ideas and one tension, with its old 51 notes archived. Five thought records include accepted principles TH-0004 and TH-0005.
       - Captured ideas are not automatically endorsed, verified or adopted; no verified independent backup, public publication or monetization commitment.
