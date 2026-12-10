@@ -322,7 +322,7 @@ projects:
       type: not-configured
       note: Editorial knowledge collection in private GitHub Markdown; no app, database, automatic intake or central work-node integration.
     notes:
-      - Private long-term collection of our own thoughts, including consciously adopted or adapted ideas with preserved source provenance.
-      - Project Memory initialized 2026-12-10 per CREATE_PROJECT, with an initial curatorial method and two pilot candidate exhibits.
-      - Candidate thoughts are not yet user-approved convictions; curatorial acceptance and future publication remain open.
-      - No verified independent backup; no public publication or monetization commitment.
+      - Private long-term museum of intellectually valuable ideas regardless of authorship, with explicit provenance and separate capture, evaluation and adoption stages.
+      - Project Memory initialized 2026-12-10 per CREATE_PROJECT; same-day scope revision documented in D006-D007.
+      - First source register SRC-0001 captures 77 separately indexed Dan Koe ideas; three pilot thought records exist, including Idea Museum itself.
+      - Captured ideas are not automatically endorsed, verified or adopted; no verified independent backup, public publication or monetization commitment.
