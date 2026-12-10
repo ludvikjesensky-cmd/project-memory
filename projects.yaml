@@ -309,3 +309,20 @@ projects:
       - Proposed URL magazines.businessbrief.cz and shared Business Brief hosting, but repository, deployment and data remain logically separate.
       - Project Memory initialized and first consolidation completed 2026-12-10 according to CREATE_PROJECT.
       - Before changing UI, read FAILURES and OPEN_QUESTIONS; dark v0.2 is a preferred visual reference, while the light Business Brief experiment is not the final approved design.
+
+
+  - id: museum-of-thoughts
+    name: Museum of Thoughts
+    status: active
+    source_of_truth:
+      type: github
+      repository: ludvikjesensky-cmd/museum-of-thoughts
+      entrypoint: PROJECT.md
+    operational:
+      type: not-configured
+      note: Editorial knowledge collection in private GitHub Markdown; no app, database, automatic intake or central work-node integration.
+    notes:
+      - Private long-term collection of our own thoughts, including consciously adopted or adapted ideas with preserved source provenance.
+      - Project Memory initialized 2026-12-10 per CREATE_PROJECT, with an initial curatorial method and two pilot candidate exhibits.
+      - Candidate thoughts are not yet user-approved convictions; curatorial acceptance and future publication remain open.
+      - No verified independent backup; no public publication or monetization commitment.
