@@ -342,6 +342,7 @@ projects:
       repository: ludvikjesensky-cmd/tannenberg-woman
       entrypoint: PROJECT.md
     notes:
-      - Separate English-language editorial and publishing project related to Tannenberg. Project Memory initialized 2026-12-23.
-      - Starts with contemporary women's experiences and English-language writing by women in 1870–1914. Research and editorial concept phase.
-      - Public name, tagline, first edition and commercial validation remain open. No operational integration verified.
+      - Separate English-language editorial and publishing project; contemporary women's experiences and English-language writing by women in 1870–1914 remain its long-term identity.
+      - On 2026-12-23 production reset in the same repository; canonical memory preserved, previous implementation and title work removed from main.
+      - Current scope is one seven-stage production workflow from selected PDF to approved print interior with original English editorial apparatus. No implementation or operational integration verified.
+      - Acquisition, marketing, sales and distribution are outside current production scope.
